@@ -75,7 +75,7 @@ const BlurredImage = ({ src, alt, title, description }) => {
     // Send request to the server
     try {
       console.log('Sending request to server...');
-      const response = await fetch('http://localhost:3000/');
+      const response = await fetch("https://testing-2-5iec.onrender.com");
       const message = await response.text();
       console.log('Server response:', message);
     } catch (error) {
